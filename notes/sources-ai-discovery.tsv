@@ -1,0 +1,15 @@
+name	upstream_url	branch	commit_sha	license	clone_date	local_path	depth
+hypothesis-forge	https://github.com/Niedharsan/hypothesis-forge	main	4d2415504a62e037fac12f974e1813a271fdb62e	NONE (no LICENSE file)	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/hypothesis-forge	deep
+paper-qa	https://github.com/Future-House/paper-qa	main	c692d0dfeac4a0296599f7fe21a253a58b7ac12a	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/paper-qa	deep
+claude-scientific-skills	https://github.com/K-Dense-AI/claude-scientific-skills	main	157fc7be3a4b6784821be0b58fa19d69b26990e0	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/claude-scientific-skills	deep
+AI-Scientist	https://github.com/SakanaAI/AI-Scientist	main	22eb79b747d6df6cef821d495b5e99996c9771ee	AI Scientist Source Code License v1.0 (custom, restrictive)	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/AI-Scientist	deep
+AI-Scientist-v2	https://github.com/SakanaAI/AI-Scientist-v2	main	e248f3b4cc49bf583d675087da232282754b1bdc	AI Scientist Source Code License v1.0 (custom, restrictive)	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/AI-Scientist-v2	deep
+openevolve	https://github.com/codelion/openevolve	main	3bbae63ca87276e072eef475fbd13a38d9cc3ae0	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/openevolve	deep
+robin	https://github.com/Future-House/robin	main	4a5cce310f3bc7663a67117db88af43b84733ffe	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/robin	deep
+data-to-paper	https://github.com/Technion-Kishony-lab/data-to-paper	main	81df14c4b9600466e645c3b2b336cc54daa3df3a	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/data-to-paper	deep
+openscientist	https://github.com/openscientist-io/openscientist	main	8eeb900db768064830b0f25bc1d8a159559eacd3	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/openscientist	deep
+AgentLaboratory	https://github.com/SamuelSchmidgall/AgentLaboratory	main	d9017d90e329112d2a80b7712f37ee9094d2cd27	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/AgentLaboratory	shallow
+Biomni	https://github.com/snap-stanford/Biomni	main	77488682d7f687486742a19f5177a1ea37cfb698	Apache-2.0 (code); data sources carry separate licenses incl. non-commercial	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/Biomni	shallow
+SciAgentsDiscovery	https://github.com/lamm-mit/SciAgentsDiscovery	main	c5c30451b29cba813a11b5ce078909a214dad9f2	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/SciAgentsDiscovery	shallow
+funsearch	https://github.com/google-deepmind/funsearch	main	cc53f274237d7ab05c19df939edbc1f9616a7c19	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/funsearch	shallow
+open-ai-co-scientist	https://github.com/llnl/open-ai-co-scientist	main	c8342c0e28474d134f80caa6b9668470ebf55258	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/ai-discovery/open-ai-co-scientist	shallow

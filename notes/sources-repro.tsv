@@ -1,0 +1,10 @@
+name	upstream_url	branch	commit_sha	license	clone_date	local_path	depth
+snakemake	https://github.com/snakemake/snakemake	main	9e4ca0ae4d550802fda665356692079a8654b33f	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/snakemake	1
+ro-crate-py	https://github.com/ResearchObject/ro-crate-py	master	7f0c641489ad8d45faae893f3a446859f6fc9f73	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/ro-crate-py	1
+prov	https://github.com/trungdong/prov	main	fedc6dc0797f21ce7b81523afa4e2babdccba15d	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/prov	1
+dvc	https://github.com/iterative/dvc (now treeverse/dvc)	main	b59add99ee667f2b352cc1be337619f965fe3fea	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/dvc	1
+nanopub-py	https://github.com/fair-workflows/nanopub (now Nanopublication/nanopub-py)	main	07f4776360b26fa0b33aeb3fe43ee0c010fcf1d9	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/nanopub	1
+datalad	https://github.com/datalad/datalad	maint	2a0fecc356ae20ed3ddc18a6c31a350564731e65	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/datalad	1
+cwltool	https://github.com/common-workflow-language/cwltool	main	72c1c66468522cf57bab9b886b7f85389b07a0f7	Apache-2.0	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/cwltool	1
+VeriLoop	https://github.com/shangliy/VeriLoop	main	b28232e62c5c01e7e094611019d1b03d28f41b3e	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/VeriLoop	1
+Agent-Native-Research-Artifact	https://github.com/ARA-Labs/Agent-Native-Research-Artifact	main	e52a925e9d03b4ada3008653e72f99b04116fca2	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/repro/Agent-Native-Research-Artifact	1

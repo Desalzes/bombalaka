@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Desalzes/bombalaka/proposals/conjecture-record.schema.json",
+  "title": "Discovery Lab conjecture record (proposal v0)",
+  "description": "One entry in the append-only conjecture ledger. A record is never edited in place: a status change is a new record with the same conjecture_id and a later created_at. Status 'verified' is reserved for records whose domain gate passed (see proposals/promotion-rule.md).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["conjecture_id", "domain", "status", "title", "created_at", "provenance", "supporting_evidence", "adversarial_log", "verification"],
+  "properties": {
+    "conjecture_id": {"type": "string", "pattern": "^conj-[0-9]{4}-[0-9]{4,}$"},
+    "domain": {"enum": ["bio_metagenomics", "calc_theory"]},
+    "status": {"enum": ["candidate", "falsified", "reproduced", "verified"]},
+    "title": {"type": "string", "minLength": 5, "maxLength": 200},
+    "created_at": {"type": "string", "format": "date-time"},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent_or_runner", "code_commit", "query_or_params"],
+      "properties": {
+        "agent_or_runner": {"type": "string"},
+        "code_commit": {"type": "string", "minLength": 7},
+        "query_or_params": {"type": "object"}
+      }
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_type", "ref_id", "summary"],
+        "properties": {
+          "source_type": {"enum": ["accession", "dataset", "literature", "symbolic_check", "counterexample_search"]},
+          "ref_id": {"type": "string", "minLength": 1},
+          "summary": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "adversarial_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check_type", "outcome", "notes"],
+        "properties": {
+          "check_type": {"enum": ["prior_art", "blind_control", "artifact_check", "counterexample_hunt"]},
+          "outcome": {"enum": ["passed", "failed", "inconclusive"]},
+          "notes": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reproduced", "domain_artifact", "limitations"],
+      "properties": {
+        "reproduced": {"type": "boolean"},
+        "domain_artifact": {"type": "string"},
+        "limitations": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "verified"}}},
+      "then": {
+        "properties": {
+          "verification": {
+            "properties": {
+              "reproduced": {"const": true},
+              "domain_artifact": {"minLength": 1},
+              "limitations": {"minItems": 1}
+            }
+          },
+          "adversarial_log": {"minItems": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"const": "reproduced"}}},
+      "then": {"properties": {"verification": {"properties": {"reproduced": {"const": true}}}}}
+    }
+  ]
+}
