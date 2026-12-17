@@ -1,0 +1,11 @@
+{
+  "conjecture_id": "conj-2026-0001",
+  "domain": "bio_metagenomics",
+  "status": "candidate",
+  "title": "ILLUSTRATIVE ONLY: placeholder showing the shape of a biology candidate record",
+  "created_at": "2026-12-17T00:00:00Z",
+  "provenance": {"agent_or_runner": "wingnut-scout-v1", "code_commit": "0000000", "query_or_params": {"note": "example, no real query was run"}},
+  "supporting_evidence": [{"source_type": "accession", "ref_id": "MGYS-EXAMPLE", "summary": "Placeholder. A real record names the exact accession and threshold."}],
+  "adversarial_log": [{"check_type": "prior_art", "outcome": "inconclusive", "notes": "Placeholder: no search was run for this example."}],
+  "verification": {"reproduced": false, "domain_artifact": "", "limitations": ["Not a real finding: schema example only"]}
+}

@@ -1,0 +1,12 @@
+name	upstream_url	branch	commit_sha	license	clone_date	local_path	depth
+biopython	https://github.com/biopython/biopython	master	407d047c481d6d516c94c153dc9ad86992b8a9ed	Biopython License Agreement (BSD-like, partly dual BSD-3)	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/biopython	git clone --depth 1; deep inspection + local run
+scanpy	https://github.com/scverse/scanpy	main	ae75be718cf30d69d6a1cef0090098c28f53fb9c	BSD-3-Clause	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/scanpy	git clone --depth 1; deep inspection + local run
+nf-core-tools	https://github.com/nf-core/tools	main	9ae33b4229f39a185af5e074bdd94e45471f4a9b	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/tools	git clone --depth 1; deep inspection + local run
+nf-core-taxprofiler	https://github.com/nf-core/taxprofiler	main	96f7b7b0f89224e3c37ba342a8e824f6dbd36393	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/taxprofiler	git clone --depth 1; deep inspection + local run
+nf-core-mag	https://github.com/nf-core/mag	main	db7772f748fd160aabc0e7fde40c15ea8f388664	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/mag	git clone --depth 1; deep inspection + local run
+deepvariant	https://github.com/google/deepvariant	r1.10	45f2627504c59785ea2b88d0256a2ec347bce7b4	BSD-3-Clause	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/deepvariant	git clone --depth 1; deep inspection + local run
+openfold	https://github.com/aqlaboratory/openfold	main	be2ec1841f16c966c65ae0e7599ebbadc725757d	Apache-2.0 (code); weights separate	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/openfold	git clone --depth 1; deep inspection + local run
+MMseqs2	https://github.com/soedinglab/MMseqs2	master	32b48e93affa7df07b0c4331cff06cac1741716e	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/MMseqs2	git clone --depth 1; deep inspection + local run
+kraken2	https://github.com/DerrickWood/kraken2	master	8d0e7ad9429c08cb60840fc63b8f0c5c901af449	MIT	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/kraken2	git clone --depth 1; deep inspection + local run
+MetaPhlAn	https://github.com/biobakery/MetaPhlAn	master	612a852fa5edd5d95ff3600ab020e9decc073dc1	MIT-style	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/MetaPhlAn	git clone --depth 1; deep inspection + local run
+cobrapy	https://github.com/opencobra/cobrapy	devel	327e9b6a744db452862b70f848e7818dca22641d	LGPL-2.0-or-later OR GPL-2.0-or-later	2026-12-17	/home/desalzes/projects/bombalaka-sources/bio/cobrapy	git clone --depth 1; deep inspection + local run

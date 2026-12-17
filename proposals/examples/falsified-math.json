@@ -1,0 +1,11 @@
+{
+  "conjecture_id": "conj-2026-0002",
+  "domain": "calc_theory",
+  "status": "falsified",
+  "title": "ILLUSTRATIVE ONLY: a falsified record still lands in the ledger with its reason",
+  "created_at": "2026-12-17T00:00:00Z",
+  "provenance": {"agent_or_runner": "wingnut-critic-v1", "code_commit": "0000000", "query_or_params": {"search_bound": 1000}},
+  "supporting_evidence": [{"source_type": "counterexample_search", "ref_id": "EXAMPLE-SEARCH", "summary": "Placeholder: a counterexample would be recorded here with its exact value."}],
+  "adversarial_log": [{"check_type": "counterexample_hunt", "outcome": "failed", "notes": "Placeholder: the claim failed at the recorded value."}],
+  "verification": {"reproduced": false, "domain_artifact": "", "limitations": []}
+}

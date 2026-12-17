@@ -1,0 +1,11 @@
+{
+  "conjecture_id": "conj-2026-0003",
+  "domain": "calc_theory",
+  "status": "verified",
+  "title": "NEGATIVE CONTROL: claims verified with no artifact and no reproduction",
+  "created_at": "2026-12-17T00:00:00Z",
+  "provenance": {"agent_or_runner": "wingnut-scout-v1", "code_commit": "0000000", "query_or_params": {}},
+  "supporting_evidence": [],
+  "adversarial_log": [],
+  "verification": {"reproduced": false, "domain_artifact": "", "limitations": []}
+}
